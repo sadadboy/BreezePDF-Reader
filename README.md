@@ -2,9 +2,9 @@
 
 [한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
-**0.1초대에 열리는 ~6MB 초경량 Windows PDF 뷰어**
+**약 6MB, 개발자 PC에서 첫 페이지가 0.1초대에 열리는 초경량 Windows PDF 뷰어**
 
-![BreezePDF Reader 실행 화면 — 웜 페이퍼 테마](screenshots/screenshot-ko.png)
+![BreezePDF Reader 실행 화면 — 웜 페이퍼 테마(Pro 테마)](screenshots/screenshot-ko.png)
 
 BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF 뷰어입니다. 약 6MB의 작은 크기, 빠른 첫 페이지 표시, 깔끔한 화면으로 무겁고 느린 PDF 프로그램 대신 가볍게 쓰도록 만들었습니다. 광고도, 계정 로그인도, 인터넷 연결도 필요 없습니다.
 
@@ -38,7 +38,7 @@ BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF �
 
 ## 주요 기능
 
-- **초경량·고속**: 약 6MB 크기, 첫 페이지가 0.1초대에 열리고 부드럽게 스크롤됩니다.
+- **초경량·고속**: 약 6MB 크기, 개발자 PC에서 첫 페이지가 0.1초대에 열리고 부드럽게 스크롤됩니다.
 - **다중 탭**: 최대 16개 문서를 탭으로 동시에 열어 둡니다. 열었던 탭과 보던 쪽은 다음 실행 때 복원됩니다.
 - **읽기 도구**: 텍스트 검색(`Ctrl+F`), 인쇄(`Ctrl+P`), 확대·축소, 페이지 이동(`Ctrl+G`), 목차·썸네일·검색 결과 사이드바
 - **보기 방식**: 한 쪽 / 두 쪽 / 책 모드, 폭 맞춤·쪽 맞춤, 전체 화면(`F11`), 프레젠테이션(`F5`)

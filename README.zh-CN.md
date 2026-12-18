@@ -2,9 +2,9 @@
 
 [한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
-**约 6MB、0.1 秒级打开的超轻量 Windows PDF 阅读器**
+**约 6MB，在开发者电脑上 0.1 秒级打开的超轻量 Windows PDF 阅读器**
 
-![BreezePDF Reader 界面 — 极简白主题](screenshots/screenshot-zh-CN.png)
+![BreezePDF Reader 界面 — 极简白主题（Pro 主题）](screenshots/screenshot-zh-CN.png)
 
 BreezePDF Reader 是一款专注于阅读的 Windows 原生 PDF 阅读器。体积仅约 6MB，首页打开很快，界面干净利落，用来替代臃肿、缓慢的 PDF 软件。没有广告，无需账户登录，也不需要网络连接。
 
@@ -38,7 +38,7 @@ BreezePDF Reader 是一款专注于阅读的 Windows 原生 PDF 阅读器。体�
 
 ## 主要功能
 
-- **超轻量 · 高速**：约 6MB，首页在 0.1 秒级打开，滚动流畅
+- **超轻量 · 高速**：约 6MB，开发者电脑上首页在 0.1 秒级打开，滚动流畅
 - **多标签页**：最多同时打开 16 个文档；上次的标签页、页码和缩放会在下次启动时恢复
 - **阅读工具**：文本搜索（`Ctrl+F`）、打印（`Ctrl+P`）、缩放、跳转页面（`Ctrl+G`）、大纲 · 缩略图 · 搜索结果侧栏
 - **视图模式**：单页 / 双页 / 书籍模式，适合页面 / 适合宽度，全屏（`F11`），演示（`F5`）

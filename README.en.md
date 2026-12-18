@@ -2,7 +2,7 @@
 
 [한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
-**A featherlight ~6MB native Windows PDF viewer that opens in about 0.1 seconds**
+**A featherlight ~6MB native Windows PDF viewer — first page in ~0.1 seconds on the developer's PC**
 
 ![BreezePDF Reader main window — Modern Light theme](screenshots/screenshot-en.png)
 
@@ -38,7 +38,7 @@ BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is 
 
 ## Features
 
-- **Tiny and fast**: about 6MB, first page in ~0.1s, smooth scrolling
+- **Tiny and fast**: about 6MB; first page in ~0.1s on the developer's PC, smooth scrolling
 - **Tabs**: up to 16 open documents; open tabs, page and zoom are restored on the next launch
 - **Reading tools**: text search (`Ctrl+F`), print (`Ctrl+P`), zoom, Go to Page (`Ctrl+G`), sidebar with outline, thumbnails and search results
 - **Views**: single page, two pages and book mode; fit page / fit width; full screen (`F11`); presentation (`F5`)
