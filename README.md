@@ -1,10 +1,40 @@
 # BreezePDF Reader
 
+[한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
+
 **0.1초대에 열리는 ~6MB 초경량 Windows PDF 뷰어**
+
+![BreezePDF Reader 실행 화면 — 웜 페이퍼 테마](screenshots/screenshot-ko.png)
 
 BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF 뷰어입니다. 약 6MB의 작은 크기, 빠른 첫 페이지 표시, 깔끔한 화면으로 무겁고 느린 PDF 프로그램 대신 가볍게 쓰도록 만들었습니다. 광고도, 계정 로그인도, 인터넷 연결도 필요 없습니다.
 
 > 이 저장소는 **배포 전용** 저장소입니다. 실행 파일과 릴리스 정보만 올라오며 소스 코드는 공개하지 않습니다.
+
+## 다운로드 및 실행
+
+### Microsoft Store (권장)
+
+- [Microsoft Store에서 BreezePDF Reader 설치](https://apps.microsoft.com/detail/9P5SMP3GXJ5D) — 설치는 무료이며, 스토어를 통해 자동으로 업데이트됩니다. 주석·OCR 같은 유료 Pro 팩은 스토어에서 필요한 것만 1회 구매로 추가할 수 있습니다.
+
+### 무료 포터블 (설치 없음)
+
+1. [v1.1.0 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.0)에서 `BreezePDF-Reader-Free-v1.1.0-win-x64.zip`을 내려받습니다.
+2. 압축을 풀고 들어 있는 `lightpdf.exe`를 실행합니다. **설치 과정이 없습니다.**
+3. PDF 파일을 프로그램 창에 끌어다 놓거나, `Ctrl+O`를 눌러 엽니다. 탐색기에서 PDF를 우클릭해 이 프로그램으로 여는 것도 됩니다.
+
+<!-- GIVEAWAY_CODES (placeholder): 신규 리딤 코드 발급·확인 후 여기에 번호별 코드 목록을 넣는다. 확인되지 않은 코드는 절대 넣지 말 것. -->
+
+### 실행 환경
+
+- Windows 10 (1809 이상) 또는 Windows 11, 64비트(x64)
+- 별도의 런타임 설치가 필요 없습니다. (VC++ 재배포 패키지 불필요)
+- 인터넷 연결 없이 동작합니다.
+
+### 참고
+
+- 포터블 실행 파일에는 코드 서명이 없어 처음 실행할 때 Windows SmartScreen 경고가 뜰 수 있습니다. 이때 **추가 정보** → **실행**을 선택하세요. (Microsoft Store 설치본에는 해당하지 않습니다.)
+- 포터블 방식이라 설정과 최근 문서 기록은 `lightpdf.exe` 옆에 저장됩니다. 프로그램을 지울 때는 폴더째 삭제하면 됩니다.
+- 기본 PDF 앱으로 지정하려면 프로그램 첫 화면의 **기본 PDF 앱으로 설정** 버튼을 누르세요.
 
 ## 주요 기능
 
@@ -18,23 +48,15 @@ BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF �
 - **광고 없음 · 로그인 없음 · 100% 오프라인**: 계정이나 결제 정보를 묻지 않으며, 텔레메트리나 파일 업로드가 없습니다. 문서는 PC 안에서만 엽니다. (웹 번역을 고를 때만 기본 브라우저에 번역 페이지가 열립니다.)
 - **암호 걸린 PDF 열기**, 끌어다 놓기로 열기(여러 파일 한 번에 가능), 최근 문서 목록
 
-## 다운로드 및 실행
+## Pro 추가 기능 (선택 · 1회 구매)
 
-1. 위 저장소의 [Releases](https://github.com/sadadboy/BreezePDF-Reader/releases) 페이지에서 최신 버전의 `BreezePDF-Reader-Free-v1.1.0-win-x64.zip`을 내려받습니다.
-2. 압축을 풀고 들어 있는 `lightpdf.exe`를 실행합니다. **설치 과정이 없습니다.**
-3. PDF 파일을 프로그램 창에 끌어다 놓거나, `Ctrl+O`를 눌러 엽니다. 탐색기에서 PDF를 우클릭해 이 프로그램으로 여는 것도 됩니다.
+무료 버전만으로 PDF 읽기에 필요한 기능은 모두 쓸 수 있습니다. Microsoft Store에서 필요한 Pro 팩만 1회 구매(구독 아님)로 추가할 수 있습니다.
 
-### 실행 환경
-
-- Windows 10 (1809 이상) 또는 Windows 11, 64비트(x64)
-- 별도의 런타임 설치가 필요 없습니다. (VC++ 재배포 패키지 불필요)
-- 인터넷 연결 없이 동작합니다.
-
-### 참고
-
-- 실행 파일에 코드 서명이 없어 처음 실행할 때 Windows SmartScreen 경고가 뜰 수 있습니다. 이때 **추가 정보** → **실행**을 선택하세요.
-- 포터블 방식이라 설정과 최근 문서 기록은 `lightpdf.exe` 옆에 저장됩니다. 프로그램을 지울 때는 폴더째 삭제하면 됩니다.
-- 기본 PDF 앱으로 지정하려면 프로그램 첫 화면의 **기본 PDF 앱으로 설정** 버튼을 누르세요.
+| 팩 | 들어 있는 기능 |
+| --- | --- |
+| 주석 & 페이지 편집 | 형광펜, 밑줄, 메모, 자유 그리기, 이미지 스탬프, 페이지 회전·순서 변경·합치기·나누기, PNG/JPG 이미지 저장 |
+| 오프라인 OCR & 보안 | 스캔 PDF 글자 인식(Windows 내장 OCR), 개인정보 영구 가리기, 워터마크, 소유자 암호 해제 |
+| 전체 통합팩 (Total) | 모든 Pro 기능 + 추가 테마 3종(퓨어 미니멀 · 다크 프로 · 웜 페이퍼) 잠금 해제 |
 
 ## 주요 단축키
 
@@ -59,48 +81,3 @@ BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF �
 
 - 버그 신고나 기능 제안은 [GitHub Issues](https://github.com/sadadboy/BreezePDF-Reader/issues)에 남겨 주세요.
 - 문제를 제보하실 때는 Windows 버전(예: Windows 11), 어떤 PDF에서 생기는지(스캔 문서, 암호 걸린 문서 등)와 상황을 함께 적어 주시면 큰 도움이 됩니다.
-
----
-
-## English
-
-**A featherlight ~6MB native Windows PDF viewer that opens in about 0.1 seconds**
-
-BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is small (~6MB), opens documents almost instantly and stays out of your way. No ads, no account, no internet connection required.
-
-> This repository is for **distribution only**. Release files and notes are published here; the source code is not public.
-
-### Features
-
-- **Tiny and fast**: about 6MB, first page in ~0.1s, smooth scrolling
-- **Tabs**: up to 16 open documents; open tabs, page and zoom are restored on the next launch
-- **Reading tools**: text search (`Ctrl+F`), print (`Ctrl+P`), zoom, Go to Page (`Ctrl+G`), sidebar with outline, thumbnails and search results
-- **Views**: single page, two pages and book mode; fit page / fit width; full screen (`F11`); presentation (`F5`)
-- **Comfort**: night reading, dark mode, inverted page colors
-- **Quick web translation**: right-click selected text to open it in Google Translate or Papago
-- **4 languages**: Korean, English, Japanese, Simplified Chinese
-- **No ads, no sign-in, 100% offline**: no account or payment details are requested, and there is no telemetry or file upload. Documents stay on your PC. (Only the web translation option opens a translation page in your default browser.)
-- **Encrypted PDFs**, drag and drop (several files at once), recent documents
-
-### Download and run
-
-1. Get the latest `BreezePDF-Reader-Free-v1.1.0-win-x64.zip` from [Releases](https://github.com/sadadboy/BreezePDF-Reader/releases).
-2. Unzip it and run `lightpdf.exe`. **No installation is needed.**
-3. Drop a PDF onto the window or press `Ctrl+O` to open one.
-
-### Requirements
-
-- Windows 10 (1809 or later) or Windows 11, 64-bit (x64)
-- No runtime to install (no VC++ redistributable needed)
-- Works fully offline
-
-### Notes
-
-- The executable is not code-signed, so Windows SmartScreen may warn on first run. Choose **More info** → **Run anyway**.
-- It is a portable app: settings and recent documents are stored next to `lightpdf.exe`. To remove it, delete the folder.
-- To make it your default PDF app, use the **Set as default PDF app** button on the start screen.
-
-### Feedback and bug reports
-
-- Please use [GitHub Issues](https://github.com/sadadboy/BreezePDF-Reader/issues) for bug reports and feature requests.
-- It helps if you include your Windows version (e.g. Windows 11) and what kind of PDF triggers the problem (scanned, password-protected, etc.).
