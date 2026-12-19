@@ -18,7 +18,7 @@ BreezePDF Reader는 문서 읽기에만 집중한 Windows용 네이티브 PDF �
 
 ### 무료 포터블 (설치 없음)
 
-1. [v1.1.1 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.1)에서 `BreezePDF-Reader-Free-v1.1.1-win-x64.zip`을 내려받습니다.
+1. [v1.3.0 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0)에서 `BreezePDF-Reader-Free-v1.3.0-win-x64.zip`을 내려받습니다.
 2. 압축을 풀고 들어 있는 `lightpdf.exe`를 실행합니다. **설치 과정이 없습니다.**
 3. PDF 파일을 프로그램 창에 끌어다 놓거나, `Ctrl+O`를 눌러 엽니다. 탐색기에서 PDF를 우클릭해 이 프로그램으로 여는 것도 됩니다.
 

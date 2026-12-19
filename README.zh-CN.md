@@ -18,7 +18,7 @@ BreezePDF Reader 是一款专注于阅读的 Windows 原生 PDF 阅读器。体�
 
 ### 免费便携版（无需安装）
 
-1. 从 [v1.1.1 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.1) 下载 `BreezePDF-Reader-Free-v1.1.1-win-x64.zip`。
+1. 从 [v1.3.0 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0) 下载 `BreezePDF-Reader-Free-v1.3.0-win-x64.zip`。
 2. 解压后运行其中的 `lightpdf.exe`。**无需安装。**
 3. 把 PDF 拖到窗口里，或按 `Ctrl+O` 打开。也可以在资源管理器中右键点击 PDF，选择用本程序打开。
 

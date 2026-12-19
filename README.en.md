@@ -18,7 +18,7 @@ BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is 
 
 ### Free portable build (no installation)
 
-1. Get `BreezePDF-Reader-Free-v1.1.1-win-x64.zip` from the [v1.1.1 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.1).
+1. Get `BreezePDF-Reader-Free-v1.3.0-win-x64.zip` from the [v1.3.0 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0).
 2. Unzip it and run `lightpdf.exe`. **No installation is needed.**
 3. Drop a PDF onto the window or press `Ctrl+O` to open one. You can also right-click a PDF in Explorer and open it with this app.
 
