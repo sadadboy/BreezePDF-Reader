@@ -18,7 +18,7 @@ BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is 
 
 ### Free portable build (no installation)
 
-1. Get `BreezePDF-Reader-Free-v1.1.0-win-x64.zip` from the [v1.1.0 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.0).
+1. Get `BreezePDF-Reader-Free-v1.1.1-win-x64.zip` from the [v1.1.1 Release](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.1.1).
 2. Unzip it and run `lightpdf.exe`. **No installation is needed.**
 3. Drop a PDF onto the window or press `Ctrl+O` to open one. You can also right-click a PDF in Explorer and open it with this app.
 
@@ -39,14 +39,14 @@ BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is 
 ## Features
 
 - **Tiny and fast**: about 6MB; first page in ~0.1s on the developer's PC, smooth scrolling
-- **Tabs**: up to 16 open documents; open tabs, page and zoom are restored on the next launch
+- **Tabs**: up to 16 open documents; open tabs, page and zoom are restored on the next launch (turn it off under File > Reopen last tabs at startup to start at the start screen)
 - **Reading tools**: text search (`Ctrl+F`), print (`Ctrl+P`), zoom, Go to Page (`Ctrl+G`), sidebar with outline, thumbnails and search results
 - **Views**: single page, two pages and book mode; fit page / fit width; full screen (`F11`); presentation (`F5`)
-- **Comfort**: night reading, dark mode, inverted page colors
+- **Comfort**: night reading (flips only the lightness and keeps hues, so header bands, table shading and chart colors survive), dark mode, inverted page colors
 - **Quick web translation**: right-click selected text to open it in Google Translate
 - **4 languages**: English, Korean, Japanese and Simplified Chinese
 - **No ads, no sign-in, 100% offline**: no account or payment details are requested, and there is no telemetry or file upload. Documents stay on your PC. (Only the web translation option opens a translation page in your default browser.)
-- **Encrypted PDFs**, drag and drop (several files at once), recent documents
+- **Encrypted PDFs**, drag and drop (several files at once), recent documents (remove one with its × button or the Delete key, or all with "Clear list")
 
 ## Optional Pro packs (one-time purchase)
 
