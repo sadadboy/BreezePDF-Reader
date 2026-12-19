@@ -22,8 +22,7 @@ Both are the same app, and every reading feature is free with no limits. The onl
 | Install | None — unzip and run `lightpdf.exe` | Install from the Store |
 | Updates | Download the new version's zip manually | Updated automatically by the Store |
 | All reading features (16 tabs, search, print, outline & thumbnails, view modes, night reading, dark mode, inverted page colours, web translation, 4 languages) | Included | Included |
-| Save as Markdown (.md) · Smart copy for AI (`Ctrl+Shift+C`) | Included | Included |
-| Pinned recent documents · OCR badges on thumbnails and other latest features | Included | Included |
+| Save as Markdown (.md) · Smart copy for AI (`Ctrl+Shift+C`) · pinned recent documents | Included | Included |
 | Pro add-ons (Annotate & Edit, Offline OCR & Security, Total) | Not included | Optional one-time Pro packs (no subscription) |
 | Subscription | None | None |
 
