@@ -91,7 +91,9 @@ Everything you need for reading PDFs is included in the free version. On Microso
 | --- | --- |
 | Annotate & Edit | Highlighter, underline, notes, freehand pen, image stamps, rotate/reorder/merge/split pages, export pages as PNG/JPG |
 | Offline OCR & Security | Text recognition for scanned PDFs (Windows built-in OCR), permanent redaction, watermarks, owner password removal |
-| Total | Unlocks every Pro feature + 3 extra themes (Pure Minimal, Dark Pro, Warm Paper) |
+| Total | Every Pro feature |
+
+Owning any Pro pack (Annotate & Edit, Offline OCR & Security, or Total) also unlocks the 3 Pro themes (Pure Minimal, Dark Pro, Warm Paper).
 
 ## Offline operation and security
 
