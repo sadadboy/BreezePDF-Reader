@@ -2,6 +2,10 @@
 
 [한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
+> **In English:** BreezePDF Reader is a ~6MB native Windows PDF viewer that opens the first page in ~0.1s — no ads, no sign-in, 100% local. **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9P5SMP3GXJ5D)** · **[Free portable v1.3.0](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0)** · [English README](README.en.md)
+
+![BreezePDF Reader 실행 화면 — 웜 페이퍼 테마(Pro 테마)](screenshots/screenshot-ko.png)
+
 **가볍고 빠른 Windows PDF 뷰어 — 약 6MB, 첫 페이지 0.1초대, Windows 10/11 네이티브**
 
 > **웹 서비스(breezepdf.com)와 Google Play의 동명 앱과는 무관한 독립 데스크톱 앱 · 광고·로그인·파일 업로드 없음 · 100% 로컬 · 구독 없음**
@@ -15,7 +19,6 @@
 - **PDF 읽기부터 활용까지 한 앱에서**: PDF → 마크다운(.md) 저장과 AI용 스마트 복사는 무료로, 오프라인 OCR·주석·페이지 편집은 Pro 팩으로. Pro 기능은 필요할 때만 불러와 가벼움을 유지합니다.
 - **무료, 구독 없음**: 무료 포터블과 Microsoft Store 설치 모두 읽기 기능은 제한 없이 무료입니다. Pro 팩은 Microsoft Store에서 필요한 것만 1회 구매(구독 아님)로 추가합니다.
 
-![BreezePDF Reader 실행 화면 — 웜 페이퍼 테마(Pro 테마)](screenshots/screenshot-ko.png)
 
 ## SumatraPDF와 무엇이 다른가요?
 
@@ -25,7 +28,7 @@ SumatraPDF는 가볍고 빠른 다포맷 문서 뷰어입니다. BreezePDF Reade
 | --- | --- | --- |
 | 무엇에 맞춘 앱 | 가볍고 빠른 다포맷 문서 뷰어 (PDF·EPUB·MOBI·CHM·DjVu·만화 등) | PDF 읽기에 집중한 Windows 10/11 네이티브 뷰어 · 최신 Windows 11 스타일 UI · 4개 언어 화면 |
 | 크기·속도 | 가볍고 빠름 | 약 6MB · 첫 페이지 0.1초대 (개발자 PC 기준) |
-| PDF 추가 기능 | 뷰어 중심 (최신 버전은 주석·OCR도 제공) | 무료: PDF → 마크다운, AI용 스마트 복사, 16개 탭 · Pro: 오프라인 OCR, 주석·페이지 편집, 영구 가리기 |
+| PDF 추가 기능 | 뷰어 중심 (주석·OCR 지원 여부는 버전에 따라 다를 수 있으니 SumatraPDF 공식 안내를 확인하세요) | 무료: PDF → 마크다운, AI용 스마트 복사, 16개 탭 · Pro: 오프라인 OCR, 주석·페이지 편집, 영구 가리기 |
 | 설치·가격 | 무료 | Microsoft Store(자동 업데이트) 또는 무료 포터블 · Pro 팩만 1회 구매, 구독 없음 |
 
 > 이 저장소는 **배포 전용** 저장소입니다. 실행 파일과 릴리스 정보만 올라오며 소스 코드는 공개하지 않습니다.
