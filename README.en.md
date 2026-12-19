@@ -8,6 +8,8 @@
 
 **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9P5SMP3GXJ5D)** · **[Download free portable v1.3.0](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0)**
 
+![BreezePDF Reader main window — Modern Light theme](screenshots/screenshot-en.png)
+
 ## Why BreezePDF
 
 - **Small and fast**: a ~6MB executable whose first page opens in about 0.1 seconds on the developer's PC, with smooth scrolling. No runtime to install.
@@ -15,7 +17,6 @@
 - **From reading to getting work done, in one app**: save PDF as Markdown (.md) and use Smart copy for AI for free; add offline OCR, annotations and page editing with optional Pro packs. Pro features load only when you need them, so the app stays light.
 - **Free, no subscription**: every reading feature is free with no limits in both the free portable build and the Microsoft Store version. Pro packs are optional one-time purchases from the Microsoft Store (not a subscription).
 
-![BreezePDF Reader main window — Modern Light theme](screenshots/screenshot-en.png)
 
 ## How is it different from SumatraPDF?
 
@@ -25,7 +26,7 @@ SumatraPDF is a light, fast viewer for many document formats. BreezePDF Reader f
 | --- | --- | --- |
 | Made for | A light, fast viewer for many formats (PDF, EPUB, MOBI, CHM, DjVu, comics and more) | A PDF-focused native Windows 10/11 viewer · modern Windows 11-style UI · 4 UI languages |
 | Size and speed | Light and fast | ~6MB · first page in ~0.1s (developer's PC) |
-| Extra PDF tools | Viewer-focused (current versions also offer annotations and OCR) | Free: PDF → Markdown, Smart copy for AI, 16 tabs · Pro: offline OCR, annotations and page editing, permanent redaction |
+| Extra PDF tools | Viewer-focused (annotation/OCR support may vary by version — see SumatraPDF's site for current details) | Free: PDF → Markdown, Smart copy for AI, 16 tabs · Pro: offline OCR, annotations and page editing, permanent redaction |
 | Install and price | Free | Microsoft Store (auto-updates) or free portable · optional one-time Pro packs, no subscription |
 
 > This repository is for **distribution only**. Release files and notes are published here; the source code is not public.
