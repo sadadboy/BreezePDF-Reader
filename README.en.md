@@ -2,13 +2,31 @@
 
 [한국어](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
-**A featherlight ~6MB native Windows PDF viewer — first page in ~0.1 seconds on the developer's PC**
+**A light, fast PDF viewer for Windows — ~6MB, first page in ~0.1s, native for Windows 10/11**
 
-> **Independent 100% local desktop app — not affiliated with the web service (breezepdf.com) · no file uploads · no subscription**
+> **Independent desktop app — not affiliated with the web service breezepdf.com or the same-name app on Google Play · no ads, no sign-in, no file uploads · 100% local · no subscription**
+
+**[Get it from Microsoft Store](https://apps.microsoft.com/detail/9P5SMP3GXJ5D)** · **[Download free portable v1.3.0](https://github.com/sadadboy/BreezePDF-Reader/releases/tag/v1.3.0)**
+
+## Why BreezePDF
+
+- **Small and fast**: a ~6MB executable whose first page opens in about 0.1 seconds on the developer's PC, with smooth scrolling. No runtime to install.
+- **No ads, no sign-in, no uploads — 100% local**: works without an internet connection, and documents you open and text you select never leave your PC. No account, no telemetry.
+- **From reading to getting work done, in one app**: save PDF as Markdown (.md) and use Smart copy for AI for free; add offline OCR, annotations and page editing with optional Pro packs. Pro features load only when you need them, so the app stays light.
+- **Free, no subscription**: every reading feature is free with no limits in both the free portable build and the Microsoft Store version. Pro packs are optional one-time purchases from the Microsoft Store (not a subscription).
 
 ![BreezePDF Reader main window — Modern Light theme](screenshots/screenshot-en.png)
 
-BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is small (~6MB), opens documents almost instantly and stays out of your way. No ads, no account, no internet connection required — nothing is uploaded, and there is no subscription.
+## How is it different from SumatraPDF?
+
+SumatraPDF is a light, fast viewer for many document formats. BreezePDF Reader focuses on PDF: fast reading plus annotations, OCR and Markdown export in one app.
+
+| | SumatraPDF | BreezePDF Reader |
+| --- | --- | --- |
+| Made for | A light, fast viewer for many formats (PDF, EPUB, MOBI, CHM, DjVu, comics and more) | A PDF-focused native Windows 10/11 viewer · modern Windows 11-style UI · 4 UI languages |
+| Size and speed | Light and fast | ~6MB · first page in ~0.1s (developer's PC) |
+| Extra PDF tools | Viewer-focused (current versions also offer annotations and OCR) | Free: PDF → Markdown, Smart copy for AI, 16 tabs · Pro: offline OCR, annotations and page editing, permanent redaction |
+| Install and price | Free | Microsoft Store (auto-updates) or free portable · optional one-time Pro packs, no subscription |
 
 > This repository is for **distribution only**. Release files and notes are published here; the source code is not public.
 
@@ -59,10 +77,11 @@ Both are the same app, and every reading feature is free with no limits. The onl
 - **Reading tools**: text search (`Ctrl+F`), print (`Ctrl+P`), zoom, Go to Page (`Ctrl+G`), sidebar with outline, thumbnails and search results
 - **Views**: single page, two pages and book mode; fit page / fit width; full screen (`F11`); presentation (`F5`)
 - **Comfort**: night reading (flips only the lightness and keeps hues, so header bands, table shading and chart colors survive), dark mode, inverted page colors
+- **PDF to Markdown · Smart copy for AI**: File > Save as Markdown (.md), and Edit > Smart copy for AI (`Ctrl+Shift+C`) joins hard line breaks inside sentences.
 - **Quick web translation**: right-click selected text to open it in Google Translate
 - **4 languages**: English, Korean, Japanese and Simplified Chinese
 - **No ads, no sign-in, 100% offline**: no account or payment details are requested, and there is no telemetry or file upload. Documents stay on your PC. (Only the web translation option opens a translation page in your default browser.)
-- **Encrypted PDFs**, drag and drop (several files at once), recent documents (remove one with its × button or the Delete key, or all with "Clear list")
+- **Encrypted PDFs**, drag and drop (several files at once), recent documents (pin up to 6 with 📌, remove one with its × button or the Delete key, or all with "Clear list")
 
 ## Optional Pro packs (one-time purchase)
 
