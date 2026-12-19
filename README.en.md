@@ -4,11 +4,28 @@
 
 **A featherlight ~6MB native Windows PDF viewer — first page in ~0.1 seconds on the developer's PC**
 
+> **Independent 100% local desktop app — not affiliated with the web service (breezepdf.com) · no file uploads · no subscription**
+
 ![BreezePDF Reader main window — Modern Light theme](screenshots/screenshot-en.png)
 
-BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is small (~6MB), opens documents almost instantly and stays out of your way. No ads, no account, no internet connection required.
+BreezePDF Reader is a fast, native Windows PDF viewer focused on reading. It is small (~6MB), opens documents almost instantly and stays out of your way. No ads, no account, no internet connection required — nothing is uploaded, and there is no subscription.
 
 > This repository is for **distribution only**. Release files and notes are published here; the source code is not public.
+
+## Free portable vs Microsoft Store
+
+Both are the same app, and every reading feature is free with no limits. The only differences are how it is installed and the optional Pro packs.
+
+| | Free portable (GitHub) | Microsoft Store |
+| --- | --- | --- |
+| Price | Free | Free to install |
+| Install | None — unzip and run `lightpdf.exe` | Install from the Store |
+| Updates | Download the new version's zip manually | Updated automatically by the Store |
+| All reading features (16 tabs, search, print, outline & thumbnails, view modes, night reading, dark mode, inverted page colours, web translation, 4 languages) | Included | Included |
+| Save as Markdown (.md) · Smart copy for AI (`Ctrl+Shift+C`) | Included | Included |
+| Pinned recent documents · OCR badges on thumbnails and other latest features | Included | Included |
+| Pro add-ons (Annotate & Edit, Offline OCR & Security, Total) | Not included | Optional one-time Pro packs (no subscription) |
+| Subscription | None | None |
 
 ## Download and run
 
@@ -57,6 +74,15 @@ Everything you need for reading PDFs is included in the free version. On Microso
 | Annotate & Edit | Highlighter, underline, notes, freehand pen, image stamps, rotate/reorder/merge/split pages, export pages as PNG/JPG |
 | Offline OCR & Security | Text recognition for scanned PDFs (Windows built-in OCR), permanent redaction, watermarks, owner password removal |
 | Total | Unlocks every Pro feature + 3 extra themes (Pure Minimal, Dark Pro, Warm Paper) |
+
+## Offline operation and security
+
+BreezePDF Reader does all of its work — opening, search, print, annotations, editing, OCR and redaction — on your PC. The app does not send documents to any server or collect usage data.
+
+- **No network requests**: every feature runs locally and keeps working on a PC with no internet connection or with outbound connections blocked by a firewall.
+- **No file uploads**: documents you open and text you select never leave your PC. There is no account, sign-in or telemetry. (Only the right-click **Web translation** option opens the selected text in Google Translate in your default browser; the translation request is made by the browser, not by the app.)
+- **Permanent redaction removes the text layer too**: redacted areas are not just covered with a black box. Redacted pages are re-rendered as 300 dpi images so the original text layer does not survive, and before saving the app re-extracts the text to confirm that none of the redacted content remains; if any is found, saving is refused. (Offline OCR & Security pack)
+- **Check it yourself**: disconnect the network (or block the app's outbound connections in Windows Firewall) and open a PDF — reading, search, OCR and redaction still work.
 
 ## Keyboard shortcuts
 
